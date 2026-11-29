@@ -2,10 +2,10 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://www.gagolewski.com</id>
   <title>Blog</title>
-  <updated>2026-11-24T17:24:53.309460+00:00</updated>
+  <updated>2026-11-29T11:32:28.842858+00:00</updated>
   <link href="https://www.gagolewski.com"/>
   <link href="https://www.gagolewski.com/blog/atom.xml" rel="self"/>
-  <generator uri="https://ablog.readthedocs.io/" version="0.11.13">ABlog</generator>
+  <generator uri="https://ablog.readthedocs.io/" version="0.11.12">ABlog</generator>
   <entry>
     <id>https://www.gagolewski.com/_news/20261030-paper-community-hierarchical.html</id>
     <title>Community detection in complex networks via node similarity, graph representation learning, and hierarchical clustering</title>
